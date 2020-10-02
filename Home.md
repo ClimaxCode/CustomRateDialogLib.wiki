@@ -3,7 +3,7 @@
 Supported features: defining custom dialog's title, description and icon custom rating scope (number of stars) provide overrided method for cancel and submit button
 
 **Screen Shots:**
-![screen 4]([screen 4](https://drive.google.com/file/d/1nD78JIQrFUPUp4f5iSiJJSo0VukiBffI/view?usp=sharing))
+[screen4](https://drive.google.com/file/d/1nD78JIQrFUPUp4f5iSiJJSo0VukiBffI/view?usp=sharing)
 ![screen 3](https://drive.google.com/file/d/1V7LtuMES-yVvZFk646jj7sZzgG4IfnUp/view?usp=sharing)
 ![screen 2](https://drive.google.com/file/d/1y1acsCYcY3xVNKczNBF99w_vEx6fFP74/view?usp=sharing)
 ![screen 1](https://drive.google.com/file/d/1nRV162EwgIj57IyE41mW3tkM9dwHhKIh/view?usp=sharing)**Integration:**
